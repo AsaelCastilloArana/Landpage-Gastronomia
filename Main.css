@@ -1,0 +1,239 @@
+/*
+ * Hoja de Estilos Personalizada para Gastronomía UT Cancún
+ * Autor: (Tu Nombre / Equipo)
+ * Basado en el análisis estratégico.
+*/
+
+/* ==== 1. VARIABLES GLOBALES Y CONFIGURACIÓN ==== */
+:root {
+    --ut-blue: #192640;
+    --ut-green: #005F41;
+    --ut-gold: #F2A900;
+    --ut-text: #212529;
+    --ut-gray-light: #F8F9FA;
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+html {
+    /* Habilita el scroll suave para los enlaces de anclaje (#) */
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--ut-text);
+}
+
+/* ==== 2. TIPOGRAFÍA Y ESTILOS GLOBALES ==== */
+h1, h2, h3, h4, h5, h6,
+.h1,.h2,.h3,.h4,.h5,.h6 {
+    font-family: var(--font-heading);
+    color: var(--ut-blue);
+    font-weight: 700;
+}
+
+.lead {
+    font-weight: 400;
+}
+
+/* Colores de texto de la marca */
+.text-brand-primary {
+    color: var(--ut-green)!important;
+}
+
+.text-brand-secondary {
+    color: var(--ut-blue)!important;
+}
+
+/* ==== 3. SOBRESCRITURA DE BOOTSTRAP (BRANDING) ==== */
+
+/* Botón Primario (CTA) */
+.btn-brand-primary {
+    background-color: var(--ut-gold);
+    border-color: var(--ut-gold);
+    color: #000;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-brand-primary:hover {
+    background-color: #d99800; /* Un tono más oscuro de dorado */
+    border-color: #d99800;
+    color: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Botón Secundario (Verde Institucional) */
+.btn-brand-secondary {
+    background-color: var(--ut-green);
+    border-color: var(--ut-green);
+    color: #fff;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-brand-secondary:hover {
+    background-color: #00442e; /* Un tono más oscuro de verde */
+    border-color: #00442e;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar */
+.navbar.navbar-brand {
+    color: var(--ut-blue);
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+}
+
+.navbar.nav-link {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--ut-text);
+    transition: color 0.2s ease;
+}
+
+.navbar.nav-link:hover,
+.navbar.nav-link.active {
+    color: var(--ut-green);
+}
+
+/* ==== 4. ESTILOS DE COMPONENTES PERSONALIZADOS ==== */
+
+/* Hero Section */
+.hero-section {
+    padding: 10rem 0;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                      url('https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Efecto Parallax */
+}
+
+.hero-section h1 {
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section.btn {
+    margin: 0.5rem;
+}
+
+/* Tarjetas (Cards) */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1)!important;
+}
+
+/* Footer */
+.footer-section {
+    background-color: var(--ut-blue);
+    color: rgba(255, 255, 255, 0.8);
+    padding-top: 4rem;
+    padding-bottom: 1rem;
+}
+
+.footer-section h5 {
+    color: #fff;
+}
+
+.footer-section.list-unstyled a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-section.list-unstyled a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+.footer-section.footer-social-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section.footer-social-link:hover {
+    color: var(--ut-gold);
+}
+
+.footer-section.copyright-bar {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 1.5rem;
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* 4.1 Estilos de Formulario y Contacto (NUEVO) */
+.contact-form.form-control {
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+    padding: 0.75rem 1rem;
+    box-shadow: none;
+    transition: all 0.3s ease;
+}
+
+.contact-form.form-control:focus {
+    border-color: var(--ut-green);
+    box-shadow: 0 0 0 0.25rem rgba(0, 95, 65, 0.15);
+}
+
+.contact-info-box {
+    border-left: 5px solid var(--ut-gold);
+}
+
+.contact-info-box p {
+    margin-bottom: 1rem;
+}
+
+.map-container {
+    position: relative;
+    height: 300px;
+}
+
+.map-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* ==== 5. AJUSTES RESPONSIVOS ==== */
+@media (max-width: 991.98px) {
+    /* Centra el botón de "Inscríbete" en el menú móvil */
+  .navbar.btn-brand-primary {
+        width: 100%;
+        margin-top: 1rem;
+        margin-left: 0!important;
+        text-align: center;
+    }
+
+  .hero-section {
+        padding: 6rem 0;
+    }
+
+  .hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+        background-attachment: scroll; /* Desactiva parallax en móvil por rendimiento */
+    }
+}
